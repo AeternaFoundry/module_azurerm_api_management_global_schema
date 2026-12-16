@@ -84,7 +84,7 @@ EOT
         contains(["json", "xml"], v.type)
       )
     ])
-    error_message = "must be one of: json, xml"
+    error_message = "must be one of: \"json\", \"xml\""
   }
   validation {
     condition = alltrue([
